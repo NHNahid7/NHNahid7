@@ -25,7 +25,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | 🛍️ **Naheed** <sub>(private repo, demo on request)</sub> | Full-stack fashion e-commerce platform for the Bangladeshi market, with bKash/Nagad and SSLCommerz payments and Steadfast/Pathao courier integration | Next.js 14, Node.js, Express, MongoDB Atlas, Cloudinary |
-| 🚌 **Student Bus Tracker** | Real-time campus bus tracking: drivers stream GPS from their phone browser, students follow the bus on a live map (updates every 4s) with speed, ETA and next stop; admins post delay alerts. Separate student, driver and admin views | Node.js, Express, MySQL, Leaflet.js, Geolocation API |
+| 🚌 **[JU Bus Tracker](https://github.com/NHNahid7/JU-Bus-Tracker)** | Live campus bus tracking for Jahangirnagar University: drivers share GPS from their phone browser, students watch buses move on a live map (updates every 4s). JWT auth with student, driver and admin roles, plus schedules, notices and complaints | FastAPI, MySQL, SQLAlchemy, Leaflet.js, Geolocation API |
 | 🏷️ **[DiscoDeal](https://github.com/NHNahid7/DiscoDeal)** | Discount and deals platform built from a Figma design, with auth, deal submission, search/filter/sort, favorites and an admin dashboard | FastAPI, SQLAlchemy, MySQL, Vanilla JS |
 
 ---
