@@ -25,7 +25,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | 🛍️ **Naheed** <sub>(private repo, demo on request)</sub> | Full-stack fashion e-commerce platform for the Bangladeshi market, with bKash/Nagad and SSLCommerz payments and Steadfast/Pathao courier integration | Next.js 14, Node.js, Express, MongoDB Atlas, Cloudinary |
-| 🚌 **Bus Tracker** | Live campus bus tracking: the driver's phone shares GPS location so students can see where the bus is in real time | GPS, real-time location sharing |
+| 🚌 **Student Bus Tracker** | Real-time campus bus tracking: drivers stream GPS from their phone browser, students follow the bus on a live map (updates every 4s) with speed, ETA and next stop; admins post delay alerts. Separate student, driver and admin views | Node.js, Express, MySQL, Leaflet.js, Geolocation API |
 | 🏷️ **[DiscoDeal](https://github.com/NHNahid7/DiscoDeal)** | Discount and deals platform built from a Figma design, with auth, deal submission, search/filter/sort, favorites and an admin dashboard | FastAPI, SQLAlchemy, MySQL, Vanilla JS |
 
 ---
@@ -42,6 +42,7 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 **Databases & cloud**
