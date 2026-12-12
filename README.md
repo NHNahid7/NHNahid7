@@ -13,7 +13,7 @@
 ### About me
 
 - 🎓 3rd-year ICT student at the **Institute of Information Technology, Jahangirnagar University**
-- 💳 I build real-world web apps: payment gateways (**bKash, Nagad, SSLCommerz**), courier APIs, live GPS tracking
+- 💳 I build real-world web apps: e-commerce checkout with **bKash/Nagad** payments, live GPS tracking, role-based admin dashboards
 - 🔐 Currently studying **Information & Data Security**, **Computer Networks** and **Operating Systems**
 - 🎯 Aiming for roles in **mobile financial services, telecom and cybersecurity**
 - 📫 Reach me at nabidulhasannahid007@gmail.com
@@ -24,7 +24,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🛍️ **Naheed** <sub>(private repo, demo on request)</sub> | Full-stack fashion e-commerce platform for the Bangladeshi market, with bKash/Nagad and SSLCommerz payments and Steadfast/Pathao courier integration | Next.js 14, Node.js, Express, MongoDB Atlas, Cloudinary |
+| 🛍️ **[Naheed](https://github.com/NHNahid7/Naheed)** | Fashion e-commerce for the Bangladeshi market: bKash/Nagad/COD checkout with server-side price and stock checks, guest checkout, Cloudinary product images, order emails and an admin dashboard. bKash Checkout API and courier APIs on the roadmap | Next.js 14, TypeScript, Node.js, Express, MongoDB Atlas, Cloudinary |
 | 🚌 **[JU Bus Tracker](https://github.com/NHNahid7/JU-Bus-Tracker)** | Live campus bus tracking for Jahangirnagar University: drivers share GPS from their phone browser, students watch buses move on a live map (updates every 4s). JWT auth with student, driver and admin roles, plus schedules, notices and complaints | FastAPI, MySQL, SQLAlchemy, Leaflet.js, Geolocation API |
 | 🏷️ **[DiscoDeal](https://github.com/NHNahid7/DiscoDeal)** | Discount and deals platform built from a Figma design, with auth, deal submission, search/filter/sort, favorites and an admin dashboard | FastAPI, SQLAlchemy, MySQL, Vanilla JS |
 
