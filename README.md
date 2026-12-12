@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/md-nabidul-hasan-nahid-nahid-9a3944354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/md-nabidul-hasan-nahid-9a3944354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://nhnahid7.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-FFCC00?style=for-the-badge&logoColor=black" /></a>
   <a href="mailto:nabidulhasannahid007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-2E7D32?style=for-the-badge" />
