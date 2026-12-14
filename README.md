@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/md-nabidul-hasan-nahid-9a3944354"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://nhnahid7.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-FFCC00?style=for-the-badge&logoColor=black" /></a>
+  <a href="https://mdnabidulhasannahid.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-FFCC00?style=for-the-badge&logoColor=black" /></a>
   <a href="mailto:nabidulhasannahid007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-2E7D32?style=for-the-badge" />
 </p>
@@ -26,9 +26,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🛍️ **[Naheed](https://github.com/NHNahid7/Naheed)** | Fashion e-commerce for the Bangladeshi market: bKash/Nagad/COD checkout with server-side price and stock checks, guest checkout, Cloudinary product images, order emails and an admin dashboard. bKash Checkout API and courier APIs on the roadmap | Next.js 14, TypeScript, Node.js, Express, MongoDB Atlas, Cloudinary |
-| 🚌 **[JU Bus Tracker](https://github.com/NHNahid7/JU-Bus-Tracker)** | Live campus bus tracking for Jahangirnagar University: drivers share GPS from their phone browser, students watch buses move on a live map (updates every 4s). JWT auth with student, driver and admin roles, plus schedules, notices and complaints | FastAPI, MySQL, SQLAlchemy, Leaflet.js, Geolocation API |
-| 🏷️ **[DiscoDeal](https://github.com/NHNahid7/DiscoDeal)** | Discount and deals platform built from a Figma design, with auth, deal submission, search/filter/sort, favorites and an admin dashboard | FastAPI, SQLAlchemy, MySQL, Vanilla JS |
+| 🛍️ **[Naheed](https://github.com/MdNabidulHasanNahid/Naheed)** | Fashion e-commerce for the Bangladeshi market: bKash/Nagad/COD checkout with server-side price and stock checks, guest checkout, Cloudinary product images, order emails and an admin dashboard. bKash Checkout API and courier APIs on the roadmap | Next.js 14, TypeScript, Node.js, Express, MongoDB Atlas, Cloudinary |
+| 🚌 **[JU Bus Tracker](https://github.com/MdNabidulHasanNahid/JU-Bus-Tracker)** | Live campus bus tracking for Jahangirnagar University: drivers share GPS from their phone browser, students watch buses move on a live map (updates every 4s). JWT auth with student, driver and admin roles, plus schedules, notices and complaints | FastAPI, MySQL, SQLAlchemy, Leaflet.js, Geolocation API |
+| 🏷️ **[DiscoDeal](https://github.com/MdNabidulHasanNahid/DiscoDeal)** | Discount and deals platform built from a Figma design, with auth, deal submission, search/filter/sort, favorites and an admin dashboard | FastAPI, SQLAlchemy, MySQL, Vanilla JS |
 
 ---
 
@@ -62,6 +62,6 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=NHNahid7&show_icons=true&hide_border=true&theme=default" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NHNahid7&layout=compact&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MdNabidulHasanNahid&show_icons=true&hide_border=true&theme=default" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdNabidulHasanNahid&layout=compact&hide_border=true" />
 </p>
